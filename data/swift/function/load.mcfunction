@@ -1,13 +1,14 @@
 say Reloaded!
 
+scoreboard objectives add swift.global dummy
 
 # Create Skill Point Objectives
 # strength -> attack damage, dexterity -> attack speed, intelligence -> ability cooldown, defense -> damage reduction, agility -> movement speed
-scoreboard objectives add strength dummy
-scoreboard objectives add dexerity dummy
-scoreboard objectives add intelligence dummy
-scoreboard objectives add defense dummy
-scoreboard objectives add agility dummy
+scoreboard objectives add swift.strength dummy
+scoreboard objectives add swift.dexerity dummy
+scoreboard objectives add swift.intelligence dummy
+scoreboard objectives add swift.defense dummy
+scoreboard objectives add swift.agility dummy
 
 
 # Notes / Ideas
