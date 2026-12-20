@@ -10,6 +10,23 @@ scoreboard objectives add swift.intelligence dummy
 scoreboard objectives add swift.defense dummy
 scoreboard objectives add swift.agility dummy
 
+# Create storage
+execute unless data storage swift:data playerdata run data modify storage swift:data playerdata set value []
+execute unless data storage swift:data config run data modify storage swift:data config set value {}
+execute unless data storage swift:data macro run data modify storage swift:data macro set value {}
+
+# Menu Draft (Character Creation)
+# Container is created to render menu
+# Contents are added to menu based on storage data
+# Player selects character menu (4 character slots)
+#   > select abilities -> clicking on an ability will open a menu of abilities to choose from (grey out already selected)
+#   > assign stat points -> allocation buttons add / subtract points
+#   > choose weapon -> select weapon from new menu
+#   > etc
+# Player submits or returns back to main menu
+#   > On submit -> function takes container contents and converts it to storage
+#   > On exit -> calls for last menu to be rendered
+
 
 # Notes / Ideas
 # 4v4 Team battle or Solo gamemodes

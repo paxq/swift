@@ -1,4 +1,4 @@
 {
 	"replace": false,
-	"values": ["swift:load"]
+	"values": ["swift:load", "spicymenu:init"]
 }
