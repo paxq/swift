@@ -2,6 +2,10 @@ say Reloaded!
 
 scoreboard objectives add swift.global dummy
 
+# Movement objectives
+scoreboard objectives add swift.wallkick_cooldown dummy
+scoreboard players set @a swift.wallkick_cooldown 0
+
 # Create Skill Point Objectives
 # strength -> attack damage, dexterity -> attack speed, intelligence -> ability cooldown, defense -> damage reduction, agility -> movement speed
 scoreboard objectives add swift.strength dummy
@@ -14,6 +18,12 @@ scoreboard objectives add swift.agility dummy
 execute unless data storage swift:data playerdata run data modify storage swift:data playerdata set value []
 execute unless data storage swift:data config run data modify storage swift:data config set value {}
 execute unless data storage swift:data macro run data modify storage swift:data macro set value {}
+
+
+# Setup base player state
+execute as @a run attribute @s movement_speed base set 0.15
+execute as @a run attribute @s sneaking_speed base set 0.95
+
 
 # Menu Draft (Character Creation)
 # Container is created to render menu
