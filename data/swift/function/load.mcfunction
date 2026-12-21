@@ -1,6 +1,11 @@
 say Reloaded!
 
 scoreboard objectives add swift.global dummy
+scoreboard objectives add swift.temp dummy
+scoreboard objectives add swift.loop dummy
+
+# Save system objectives
+scoreboard objectives add swift.character.save_slot dummy
 
 # Movement objectives
 scoreboard objectives add swift.wallkick_cooldown dummy
