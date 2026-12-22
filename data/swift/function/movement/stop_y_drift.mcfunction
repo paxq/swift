@@ -4,8 +4,10 @@
 # # $tp @s @e[type=block_display, limit=1, tag=swift.stop_wallrun_y_drift, tag=$(uuid_key)]
 # # $kill @e[type=block_display, tag=swift.stop_wallrun_y_drift, tag=$(uuid_key)]
 
-# execute if score @s swift.temp matches ..-30 run attribute @s gravity base set -2
-# execute if score @s swift.temp matches ..-20 run attribute @s gravity base set -1
-# execute if score @s swift.temp matches ..-10 run attribute @s gravity base set -0.5
-# execute if score @s swift.temp matches ..-5 run attribute @s gravity base set -0.1
 # execute if score @s swift.temp matches ..-2 run attribute @s gravity base set -0.01
+# execute if score @s swift.temp matches ..-5 run attribute @s gravity base set -0.05
+# execute if score @s swift.temp matches ..-8 run attribute @s gravity base set -0.08
+# execute if score @s swift.temp matches ..-10 run attribute @s gravity base set -0.1
+# execute if score @s swift.temp matches ..-20 run attribute @s gravity base set -0.3
+# execute if score @s swift.temp matches ..-30 run attribute @s gravity base set -0.45
+# execute if score @s swift.temp matches ..-50 run attribute @s gravity base set -0.5
