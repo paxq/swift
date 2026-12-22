@@ -1,0 +1,2 @@
+$execute unless data storage spicymenu:data render[{UUID:$(UUID)}] run data modify storage spicymenu:data render append value {UUID:$(UUID), uuid_key:""}
+$data modify storage spicymenu:data render[{UUID:$(UUID)}].uuid_key set value "$(block_1)_$(block_2)_$(block_3)_$(block_4)"

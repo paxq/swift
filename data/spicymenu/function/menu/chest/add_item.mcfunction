@@ -1,0 +1,1 @@
+$item replace entity @s container.$(index) with white_stained_glass_pane[item_model="$(sprite)", item_name="$(text)", lore=$(lore), custom_data={onclick:"$(onclick)", button_type:"$(type)", gui_item:1b}]

@@ -1,4 +1,4 @@
 {
 	"replace": false,
-	"values": ["swift:tick"]
+	"values": ["swift:tick", "spicymenu:main"]
 }
