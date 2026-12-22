@@ -1,0 +1,1 @@
+$kill @e[tag=swift.activate_boost, tag=$(uuid_key), type=armor_stand]

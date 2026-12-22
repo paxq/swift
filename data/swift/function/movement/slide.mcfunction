@@ -3,8 +3,8 @@ execute as @s[tag=swift.is_sneaking] unless predicate swift:is_sneaking run tag 
 
 attribute @s[tag=swift.is_sneaking] friction_modifier base set 0.15
 attribute @s[tag=swift.is_sneaking] air_drag_modifier base set 0
-attribute @s[tag=swift.is_sneaking] jump_strength base set 0.35
+attribute @s[tag=swift.is_sneaking] jump_strength base reset
 
 attribute @s[tag=!swift.is_sneaking] friction_modifier base reset
 attribute @s[tag=!swift.is_sneaking] air_drag_modifier base reset
-attribute @s[tag=!swift.is_sneaking] jump_strength base reset
+attribute @s[tag=!swift.is_sneaking] jump_strength base set 0.5

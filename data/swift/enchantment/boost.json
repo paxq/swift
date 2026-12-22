@@ -1,17 +1,17 @@
 {
   "anvil_cost": 4,
-  "description": "swift.wallkick",
+  "description": "swift.boost",
   "max_cost": {
     "base": 65,
     "per_level_above_first": 9
   },
-  "max_level": 1,
+  "max_level": 20,
   "min_cost": {
     "base": 15,
     "per_level_above_first": 9
   },
   "slots": [
-    "any"
+    "feet"
   ],
   "supported_items": "#minecraft:enchantable/foot_armor",
   "weight": 2,
@@ -35,8 +35,8 @@
           "immune_blocks": "#minecraft:blocks_wind_charge_explosions",
           "knockback_multiplier": {
             "type": "minecraft:linear",
-            "base": 0.7,
-            "per_level_above_first": 1
+            "base": 0.1,
+            "per_level_above_first": 0.1
           },
           "large_particle": {
             "type": "minecraft:gust_emitter_large"

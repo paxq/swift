@@ -1,0 +1,1 @@
+$data modify storage swift:data playerdata[{UUID:$(UUID)}].uuid_key set value swift.$(block_1)_$(block_2)_$(block_3)_$(block_4)

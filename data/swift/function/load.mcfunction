@@ -8,6 +8,8 @@ scoreboard objectives add swift.loop dummy
 scoreboard objectives add swift.character.save_slot dummy
 
 # Movement objectives
+scoreboard objectives add swift.wallrun_time dummy
+scoreboard players set @a swift.wallrun_time 0
 scoreboard objectives add swift.wallrun_direction dummy
 scoreboard players set @a swift.wallrun_direction 0
 scoreboard objectives add swift.wallkick_cooldown dummy
@@ -28,9 +30,11 @@ execute unless data storage swift:data macro run data modify storage swift:data 
 
 
 # Setup base player state
+execute as @a run attribute @s safe_fall_distance base set 12
 execute as @a run attribute @s movement_speed base set 0.15
 execute as @a run attribute @s sneaking_speed base set 0.95
 
+execute as @a run function swift:uuid/create_uuid
 
 # Menu Draft (Character Creation)
 # Container is created to render menu
