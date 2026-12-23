@@ -30,7 +30,7 @@ execute unless data storage swift:data config run data modify storage swift:data
 execute unless data storage swift:data macro run data modify storage swift:data macro set value {}
 
 # Setup base player state
-execute as @a run attribute @s safe_fall_distance base set 12
+execute as @a run attribute @s safe_fall_distance base set 999
 execute as @a run attribute @s movement_speed base set 0.15
 execute as @a run attribute @s sneaking_speed base set 0.95
 
