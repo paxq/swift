@@ -3,7 +3,7 @@ data modify storage swift:data macro.temp_motion set from entity @s Motion
 
 $data modify storage swift:data macro.temp_motion[0] set from storage swift:data playerdata[{UUID:$(UUID)}].speed_tracker.x
 $data modify storage swift:data macro.temp_motion[2] set from storage swift:data playerdata[{UUID:$(UUID)}].speed_tracker.z
-data modify storage swift:data macro.temp_motion[1] set value 0.45
+data modify storage swift:data macro.temp_motion[1] set value 0.35
 
 # Push to the side
 execute store result storage swift:data macro.temp_yaw double 0.017453292519943295 run data get entity @s Rotation[0]

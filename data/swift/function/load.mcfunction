@@ -8,6 +8,7 @@ scoreboard objectives add swift.loop dummy
 scoreboard objectives add swift.character.save_slot dummy
 
 # Movement objectives
+scoreboard objectives add swift.jump_time dummy
 scoreboard objectives add swift.wallrun_time dummy
 scoreboard players set @a swift.wallrun_time 0
 scoreboard objectives add swift.wallrun_direction dummy

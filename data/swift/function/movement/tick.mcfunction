@@ -4,6 +4,11 @@ function swift:movement/disable_sprint
 # Update speed tracker
 function swift:movement/speed_tracker/update with entity @s
 
+# Variable jump height
+execute if predicate swift:is_jumping run scoreboard players add @s swift.jump_time 1
+execute unless predicate swift:is_jumping run scoreboard players set @s swift.jump_time 0
+execute if score @s swift.jump_time matches 1..5 run function swift:movement/boost_jump_height with entity @s
+
 # Check and execute slide
 function swift:movement/slide
 
