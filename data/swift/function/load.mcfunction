@@ -28,13 +28,15 @@ execute unless data storage swift:data playerdata run data modify storage swift:
 execute unless data storage swift:data config run data modify storage swift:data config set value {}
 execute unless data storage swift:data macro run data modify storage swift:data macro set value {}
 
-
 # Setup base player state
 execute as @a run attribute @s safe_fall_distance base set 12
 execute as @a run attribute @s movement_speed base set 0.15
 execute as @a run attribute @s sneaking_speed base set 0.95
 
 execute as @a run function swift:uuid/create_uuid
+
+# Init Speed Tracker (for movement)
+function swift:movement/speed_tracker/init
 
 # Menu Draft (Character Creation)
 # Container is created to render menu
