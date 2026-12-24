@@ -8,7 +8,14 @@ scoreboard objectives add swift.loop dummy
 scoreboard objectives add swift.character.save_slot dummy
 
 # Movement objectives
-scoreboard objectives add swift.jump_time dummy
+scoreboard objectives add swift.double_jump_window dummy
+scoreboard players set @a swift.double_jump_window 10
+scoreboard objectives add swift.jump_release_time dummy
+scoreboard objectives add swift.max_jump_count dummy
+scoreboard objectives add swift.jump_count dummy
+scoreboard players set @a swift.max_jump_count 0
+scoreboard players operation @a swift.jump_count = @a swift.max_jump_count
+
 scoreboard objectives add swift.wallrun_time dummy
 scoreboard players set @a swift.wallrun_time 0
 scoreboard objectives add swift.wallrun_direction dummy
@@ -30,7 +37,6 @@ execute unless data storage swift:data config run data modify storage swift:data
 execute unless data storage swift:data macro run data modify storage swift:data macro set value {}
 
 # Setup base player state
-execute as @a run attribute @s safe_fall_distance base set 999
 execute as @a run attribute @s movement_speed base set 0.15
 execute as @a run attribute @s sneaking_speed base set 0.95
 

@@ -19,5 +19,5 @@ execute if score @s[tag=swift.is_wallrunning, scores={swift.wallrun_time=1}] swi
 
 scoreboard players add @s[tag=swift.is_wallrunning] swift.wallrun_time 1
 
-attribute @s[tag=!swift.is_wallrunning] gravity base reset
+attribute @s[tag=!swift.is_wallrunning] gravity base set 0.04
 scoreboard players set @s[tag=!swift.is_wallrunning] swift.wallrun_time 0

@@ -4,11 +4,14 @@ function swift:movement/disable_sprint
 # Update speed tracker
 function swift:movement/speed_tracker/update with entity @s
 
-# Variable jump height
-# execute if predicate swift:is_jumping run scoreboard players add @s swift.jump_time 1
-# execute as @s[nbt={OnGround:1b}] run scoreboard players set @s swift.jump_time 0
-# execute if score @s swift.wallrun_time matches 1 run scoreboard players set @s swift.jump_time 0
-# execute if score @s swift.jump_time matches 1..5 run function swift:movement/boost_jump_height with entity @s
+# Double jump
+tag @s remove swift.can_double_jump
+tag @s[nbt={OnGround:1b}] add swift.can_double_jump
+tag @s[tag=swift.is_wallrunning] add swift.can_double_jump
+tag @s[scores={swift.jump_count=1..}] add swift.can_double_jump
+
+scoreboard players operation @s[tag=swift.can_double_jump, scores={swift.jump_count=..0}] swift.jump_count = @s swift.max_jump_count
+function swift:movement/check_for_double_jump
 
 # Check and execute slide
 function swift:movement/slide
